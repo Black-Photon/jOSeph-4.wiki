@@ -1,0 +1,1 @@
+A new version of the app, which makes better uses of classes, css and fxml to give to the best possible experience
