@@ -1,0 +1,1 @@
+The quiz gives easy to difficult questions on Maths, Science and Computing. Improve your knowledge by trying all 9 total questions.
