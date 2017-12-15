@@ -1,0 +1,1 @@
+Need to make a note? Simply click 'New Note', and you can create and edit your own notes, separate from other logins.
